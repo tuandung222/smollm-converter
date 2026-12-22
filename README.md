@@ -176,5 +176,5 @@ For an in-depth pedagogical breakdown of model porting principles, read **[DOCS_
 
 ## 👤 Author & Contributor
 - **Author:** Võ Phạm Tuấn Dũng ([@tuandung222](https://github.com/tuandung222))
-- **Email:** `tuandung12092002@gmail.com` / `75377334+tuandung222@users.noreply.github.com`
+- **Email:** `75377334+tuandung222@users.noreply.github.com`
 - **Institution:** Ho Chi Minh City University of Technology (HCMUT - VNU-HCM)
